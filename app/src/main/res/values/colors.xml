@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colours -->
+    <color name="ink">#141B34</color>
+    <color name="ink_soft">#36426E</color>
+    <color name="amber">#F5B041</color>
+    <color name="paper">#F6F4EE</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Text and lines -->
+    <color name="muted">#5C6379</color>
+    <color name="muted_on_ink">#B9C0D6</color>
+    <color name="line">#D9D6CC</color>
+
+    <!-- Answer feedback -->
+    <color name="correct_green">#1E7B4F</color>
+    <color name="wrong_red">#B93A32</color>
+</resources>

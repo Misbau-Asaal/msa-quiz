@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MSA Quiz</string>
+
+    <!-- Developer identity -->
+    <string name="developer_name">Misbau Saidu Adamu</string>
+
+    <!-- Home screen -->
+    <string name="tagline">Test what you know about Java, Kotlin and Android.</string>
+    <string name="best_score">Best score: %1$d / %2$d</string>
+    <string name="no_best_score">No score yet. Set the first one.</string>
+    <string name="start_quiz">Start quiz</string>
+    <string name="about">About this app</string>
+    <string name="built_by">Built by %1$s</string>
+    <string name="about_message">Designed and built by %1$s\n\nVersion %2$s\nWritten in Kotlin. Based on the Android Knowledge quiz app tutorial.</string>
+    <string name="close">Close</string>
+
+    <!-- Quiz screen -->
+    <string name="question_progress">Question %1$d of %2$d</string>
+    <string name="current_score">Score %1$d</string>
+    <string name="option_label">%1$s.  %2$s</string>
+    <string name="leave_title">Leave the quiz?</string>
+    <string name="leave_message">Your progress in this round will be lost.</string>
+    <string name="leave">Leave</string>
+    <string name="stay">Keep playing</string>
+
+    <!-- Results screen -->
+    <string name="score_out_of">out of %1$d</string>
+    <string name="result_excellent">Excellent work</string>
+    <string name="result_good">Good effort</string>
+    <string name="result_practise">Keep practising</string>
+    <string name="result_summary">%1$d correct, %2$d wrong</string>
+    <string name="new_best">New best score</string>
+    <string name="play_again">Play again</string>
+    <string name="home">Back to home</string>
+</resources>
