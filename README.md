@@ -6,6 +6,18 @@ Android quiz app written in Kotlin. It asks 10 multiple-choice questions about J
 
 Based on the Android Knowledge tutorial "Quiz App in Android Studio using Kotlin": https://youtu.be/pXZR0QiwvrU
 
+## Screenshots
+
+Taken on a Samsung A05.
+
+| Home | Right answer | Wrong answer |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="220" alt="Home screen with the M logo, best score 10 / 10 and a Start quiz button"> | <img src="docs/screenshots/right-answer.png" width="220" alt="Question 4 of 10 with the right option in green and a score of 3"> | <img src="docs/screenshots/wrong-answer.png" width="220" alt="Question 7 of 10 with the chosen option in red and the right option in green"> |
+
+| Score going up | Result: 7 out of 10 | Result: full score |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/score-up.png" width="220" alt="Question 5 of 10 with the right option in green and a score of 4"> | <img src="docs/screenshots/result-7.png" width="220" alt="Results screen: 7 out of 10, Good effort, best score 10 / 10"> | <img src="docs/screenshots/result-10.png" width="220" alt="Results screen: 10 out of 10, Excellent work, best score 10 / 10"> |
+
 ## Run it
 
 1. In Android Studio choose **File > Open** and select this `QuizApp` folder.
